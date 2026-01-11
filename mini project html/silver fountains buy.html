@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Card</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.product-card{
+    width:320px;
+    background:#fff;
+    margin:40px auto;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* MAIN IMAGE */
+.main-img{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.main-img img{
+    width:100%;
+    max-height:160px;
+    object-fit:cover;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.product-images{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.product-images img{
+    width:30%;
+    height:70px;
+    object-fit:cover;
+    border:1px solid #ccc;
+}
+
+.product-title{
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.rating{
+    color:#f4b400;
+    font-size:16px;
+}
+
+.price{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.price span{
+    color:green;
+    font-weight:bold;
+}
+
+.price del{
+    color:#888;
+    font-size:14px;
+    margin-left:8px;
+}
+
+.features{
+    font-size:14px;
+    margin:10px 0;
+}
+
+.features li{
+    margin-bottom:5px;
+}
+
+.buy-btn{
+    background:red;
+    color:#fff;
+    border:none;
+    width:100%;
+    padding:10px;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.buy-btn:hover{
+    background:darkred;
+}
+</style>
+</head>
+
+<body>
+
+<div class="product-card">
+
+    <div class="main-img">
+        <img src="silver fountains.jpg" alt="Red Sparklers">
+    </div>
+
+    <div class="product-images">
+        <img src="fountain 1.jpg">
+        <img src="fountain 2.jpg">
+        <img src="fountain 3.jpg">
+    </div>
+
+    <div class="product-title">Asok Ground Chakkar Deluxe</div>
+
+    <div class="rating">★★★★☆ (4.2)</div>
+
+    <div class="price">
+        <span>₹210</span>
+        <del>₹260</del>
+    </div>
+
+    <ul class="features">
+        <li>Colorful spinning ground chakkar</li>
+        <li>Deluxe pack with bright sparks</li>
+        <li>Low noise fireworks</li>
+        <li>Safe outdoor ground use</li>
+        <li>Made in Sivakasi</li>
+    </ul>
+
+    <button class="buy-btn">Buy Now</button>
+
+</div>
+
+</body>
+</html>
